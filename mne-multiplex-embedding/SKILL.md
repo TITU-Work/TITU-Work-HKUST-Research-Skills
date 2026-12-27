@@ -6,8 +6,8 @@ license: MIT
 category: research
 author:
   name: TITU Work
-  url: https://github.com/LobeHub-Enterprise-CPC
-repository: https://github.com/LobeHub-Enterprise-CPC/TITU-Work-HKUST-Research-Skills
+  url: https://github.com/TITU-Work
+repository: https://github.com/TITU-Work/TITU-Work-HKUST-Research-Skills
 sourceUrl: https://github.com/HKUST-KnowComp/MNE
 tags:
   - 香港科技大学
