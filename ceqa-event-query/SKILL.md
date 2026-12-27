@@ -7,7 +7,7 @@ category: research
 author:
   name: TITU Work
   url: https://github.com/LobeHub-Enterprise-CPC
-repository: https://github.com/LobeHub-Enterprise-CPC/TiTuWork-HKUST-Research-Skills
+repository: https://github.com/LobeHub-Enterprise-CPC/TITU-Work-HKUST-Research-Skills
 sourceUrl: https://github.com/HKUST-KnowComp/CEQA
 tags:
   - 香港科技大学
